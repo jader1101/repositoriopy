@@ -1,0 +1,7 @@
+
+
+numero_uno = 15
+numero_dos = 5
+
+suma = numero_uno + numero_dos
+print("respuesta =",suma)
