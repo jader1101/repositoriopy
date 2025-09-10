@@ -8,3 +8,6 @@ print("respuesta =",suma)
 
 resta = numero_uno - numero_dos
 print("respuesta =",resta)
+
+multiplicacion = numero_uno * numero_dos
+print("respuesta =",multiplicacion)
